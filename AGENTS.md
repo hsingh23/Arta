@@ -61,12 +61,12 @@ serve locally → eyeball the page in a browser → commit.
    overwrites `index.html`, `assets/mobirise/css/mbr-additional.css`, and can
    churn cache-bust query strings (`?v=XXXXXX`) plus Mobirise promo-footer
    text. Keep the two in sync.
-2. **Broken anchor:** navbar "Services" links to `#services`, but no element
-   has that id (real ids look like `features-69-uKtmzEn0Qa`). Fix in the
-   Mobirise app, not by hand.
-3. **Placeholder links remain:** "View Work", "Menu", and event "Book" buttons
-   point to `https://mobiri.se`; forms post to `https://mobirise.eu/`. These
-   are template defaults awaiting real destinations.
+2. **In-page links use generated section ids** (like `#gallery-14-uKtmzEnFQk`),
+   in both `index.html` and `project.mobirise`. If a block is replaced in the
+   Mobirise app, its id changes and links to it need updating.
+3. **Placeholder links remain:** the social icons point to `https://mobiri.se`
+   and forms post to `https://mobirise.eu/`. These are template defaults
+   awaiting real destinations.
 4. **Personal data in repo:** a WhatsApp number (`wa.me/6285624112528`),
    phone, and email are intentionally public marketing contact channels — fine
    to keep in docs/code, but never add anything private.
