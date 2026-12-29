@@ -94,8 +94,7 @@ None. This is a pure static site with no runtime configuration.
 ## Known limitations (placeholders from the template)
 
 - The contact/subscribe forms post to `https://mobirise.eu/` (Mobirise's form endpoint) — they are not wired to the artist's own backend or inbox.
-- Several buttons still point at Mobirise placeholders (`https://mobiri.se`), e.g. "View Work", "Menu", and the event "Book" buttons.
-- The navbar `Services` link targets `#services`, but no section carries that id — the anchor does not scroll anywhere.
+- The social icons still point at Mobirise placeholders (`https://mobiri.se`).
 - Testimonial names and pricing are template placeholder content.
 
 ## License
